@@ -2,7 +2,7 @@
 
 공부와 경험을 기록하는 Jekyll 블로그입니다. [Chirpy starter](https://github.com/cotes2020/chirpy-starter)를 바탕으로 구성했습니다.
 
-- 예정 주소: https://oyatmin1031.github.io
+- 블로그: https://oyatmin1031.github.io
 - 테마: Chirpy 7.6 계열
 - 언어·시간대: 한국어, Asia/Seoul
 - 댓글·방문 통계: 사용하지 않음
@@ -56,7 +56,9 @@ bash tools/test.sh
 
 프로덕션 빌드 후 내부 링크와 HTML을 검사합니다. 외부 링크의 접속 가능 여부는 검사하지 않습니다. `docs/`의 조사 자료와 README는 사이트에서 제외합니다.
 
-## GitHub Pages 배포
+## GitHub Pages 배포 (최초 설정)
+
+이 저장소는 아래 설정으로 이미 배포되어 있습니다. 새 저장소에 다시 구성할 때만 다음 절차를 따릅니다.
 
 1. GitHub에서 `oyatmin1031.github.io`라는 **공개 저장소**를 만듭니다.
 2. 이 프로젝트를 저장소의 `main` 브랜치로 올립니다.
